@@ -1,0 +1,20 @@
+/** Storage keys aligned with prototype.html */
+export const STORAGE_KEYS = {
+  trades: 'fxjv2_trades',
+  playbook: 'fxjv2_pb',
+  checklist: 'fxjv2_cl',
+  missed: 'fxjv2_missed',
+  psychJournal: 'fxjv3_psych',
+  discStreak: 'fxjv3_discstreak',
+  dciHistory: 'fxjv3_dciHist',
+  sessionReviews: 'fxjv3_sr',
+  biasAssessment: 'fxjv3_bias',
+  commitment: 'fxjv3_commit',
+  customRules: 'fxjv3_rules',
+  dailyPlans: 'fxjv6_dailyPlans',
+  monthlyReviews: 'fxjv6_monthlyReviews',
+  riskLimits: 'fxjv3_riskLimits',
+  triggerTracker: 'fxjv3_triggers',
+  theme: 'fxjv6_theme',
+  shotsPrefix: 'fxjv2_shots_',
+} as const
